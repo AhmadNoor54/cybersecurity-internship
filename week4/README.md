@@ -15,11 +15,8 @@ Performed an authorized penetration testing assessment of Mediroza General Hospi
 ## Tools Used
 - Kali Linux
 - cURL
-- Hash Calculator
-- Password Cracker
 - qpdf
 - ExifTool
-- ChatGPT
 - pdfcrack
 
 ## Key Findings
