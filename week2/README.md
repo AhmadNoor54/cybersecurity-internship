@@ -1,12 +1,10 @@
-# Week 2 – Cybersecurity Internship
+# Week 2 – Footprinting, Reconnaissance & Network Scanning
 
-**Organization:** NetworkWalks  
+**Organization:** NetworkWalks
 **Batch:** B084-Networkwalks
 
-## Tasks Completed
-
-- **Footprinting & Reconnaissance:** Used Kali Linux tools to gather domain and website information.
-- **Network Scanning:** Used Zenmap to discover 14 active hosts on my local network.
+## Project Description
+This project focuses on practical cybersecurity reconnaissance and network discovery using Kali Linux. It involves gathering domain and website intelligence, performing DNS enumeration, identifying web technologies, detecting web application firewalls (WAFs), and scanning the local network to identify active hosts.
 
 ## Tools Used
 - Kali Linux
@@ -18,12 +16,12 @@
 - cURL
 - Zenmap (Nmap)
 
-## Learning Outcomes
-Gained practical experience in domain reconnaissance, DNS enumeration, website fingerprinting, firewall detection, and network discovery.
-
-## Evidence
-Screenshots and the practical report are included in this repository.
+## Key Findings
+- Performed domain and website reconnaissance.
+- Explored DNS records and domain information.
+- Identified website technologies and checked for WAF protection.
+- Discovered **14 active hosts** on the local network using Zenmap.
 
 ---
 
-*Completed as part of my Cybersecurity & Ethical Hacking Internship at NetworkWalks.*
+*Part of my Cybersecurity & Ethical Hacking Internship at NetworkWalks.*
