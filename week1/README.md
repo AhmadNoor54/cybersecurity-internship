@@ -16,3 +16,7 @@ Installation and initial configuration of Kali Linux in a virtual machine using 
 - Introduction to Kali Linux.
 - Understanding Linux installation and configuration.
 - Basic knowledge of virtualization using VirtualBox.
+
+---
+
+*Part of my Cybersecurity & Ethical Hacking Internship at NetworkWalks.*
