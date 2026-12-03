@@ -1,21 +1,18 @@
 # Week 1 – Kali Linux Installation
 
-**Organization:** NetworkWalks  
-**Batch:** B084-Networkwalks
+## Internship Information
+- **Organization:** NetworkWalks
+- **Batch:** B084-Networkwalks
+- **Program:** Cybersecurity & Ethical Hacking Internship
 
-## Task Completed
-- Downloaded and installed Kali Linux.
-- Set up Kali Linux in a Virtual Machine.
-- Configured the virtual machine and completed the initial setup.
+## Project Description
+Installation and initial configuration of Kali Linux in a virtual machine using Oracle VirtualBox.
 
 ## Tools Used
 - Kali Linux
-- VirtualBox
+- Oracle VirtualBox
 
 ## Learning Outcomes
-Learned the basics of setting up a Linux environment using virtualization.
-
-
----
-
-*Completed as part of my Cybersecurity & Ethical Hacking Internship at NetworkWalks.*
+- Introduction to Kali Linux.
+- Understanding Linux installation and configuration.
+- Basic knowledge of virtualization using VirtualBox.
