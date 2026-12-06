@@ -6,7 +6,6 @@
 |---|---|
 | Prepared By | Ahmad Noor |
 | Program/Batch | B084-Networkwalks |
-| Date | 3 December 2026 |
 | Target Organization | Mediroza Hospital (Networkwalks) |
 
 ## Risk Analysis
