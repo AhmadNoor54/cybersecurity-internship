@@ -35,7 +35,7 @@ This screenshot shows an attempt to log in using an incorrect password. It helps
 ### 3. SQL Injection Testing
 This screenshot demonstrates SQL injection testing on the login page to check whether user input is properly validated and whether the authentication mechanism is vulnerable to injection attacks.
 
-![SQL Injection Testing](Patient_portal/sqlinjection.jpeg)
+![SQL Injection Testing](Patient_portal/sql_injection.jpeg)
 
 ### 4. Patient Portal Access
 This screenshot shows the patient portal interface and documents the application's accessible functionality during the security assessment.
