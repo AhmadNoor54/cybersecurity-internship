@@ -35,19 +35,19 @@ This screenshot shows an attempt to log in using an incorrect password. It helps
 ### 3. SQL Injection Testing
 This screenshot demonstrates SQL injection testing on the login page to check whether user input is properly validated and whether the authentication mechanism is vulnerable to injection attacks.
 
-![SQL Injection Testing](sqlinjection.jpeg)
+![SQL Injection Testing](Patient_portal/sqlinjection.jpeg)
 
 ### 4. Patient Portal Access
 This screenshot shows the patient portal interface and documents the application's accessible functionality during the security assessment.
 
-![Patient Portal](Patient_Portal.jpeg)
+![Patient Portal](Patient_portal/Patient_Portal.jpeg)
 
 ### 5. Password Security Testing
 This screenshot documents the password security assessment, focusing on evaluating the strength of PDF passwords and their resistance to wordlist-based guessing.
 
-![Password Security Testing](passwords.jpeg)
+![Password Security Testing](Patient_portal/passwords.jpeg)
 
 ### 6. ExifTool Metadata Analysis
 This screenshot demonstrates the use of ExifTool to inspect metadata embedded in PDF files and identify potentially exposed sensitive information.
 
-![ExifTool Evidence](exiftool.jpeg)
+![ExifTool Evidence](Curl-Wget/exiftool.jpeg)
