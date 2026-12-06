@@ -30,7 +30,7 @@ This screenshot demonstrates the use of the Curl command-line tool to send HTTP 
 ### 2. Invalid Password Testing
 This screenshot shows an attempt to log in using an incorrect password. It helps assess how the application handles invalid login credentials and whether its error messages reveal useful information.
 
-![Entering Wrong Password](wrong_password.jpeg)
+![Entering Wrong Password](Patient_portal/wrong_password.jpeg)
 
 ### 3. SQL Injection Testing
 This screenshot demonstrates SQL injection testing on the login page to check whether user input is properly validated and whether the authentication mechanism is vulnerable to injection attacks.
@@ -45,7 +45,7 @@ This screenshot shows the patient portal interface and documents the application
 ### 5. Password Security Testing
 This screenshot documents the password security assessment, focusing on evaluating the strength of PDF passwords and their resistance to wordlist-based guessing.
 
-![Password Security Testing](Patient_portal/passwords.jpeg)
+![Password Security Testing](Patient_data/passwords.jpeg)
 
 ### 6. ExifTool Metadata Analysis
 This screenshot demonstrates the use of ExifTool to inspect metadata embedded in PDF files and identify potentially exposed sensitive information.
