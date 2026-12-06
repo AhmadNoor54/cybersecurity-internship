@@ -25,29 +25,29 @@
 ### 1. Curl Evidence
 This screenshot demonstrates the use of the Curl command-line tool to send HTTP requests and inspect the server's response during web application testing.
 
-![Curl Evidence](week4/Curl-Wget/curl.jpeg)
+![Curl Evidence](Curl-Wget/curl.jpeg)
 
 ### 2. Invalid Password Testing
 This screenshot shows an attempt to log in using an incorrect password. It helps assess how the application handles invalid login credentials and whether its error messages reveal useful information.
 
-![Entering Wrong Password](week4/wrong_password.jpeg)
+![Entering Wrong Password](wrong_password.jpeg)
 
 ### 3. SQL Injection Testing
 This screenshot demonstrates SQL injection testing on the login page to check whether user input is properly validated and whether the authentication mechanism is vulnerable to injection attacks.
 
-![SQL Injection Testing](week4/sqlinjection.jpeg)
+![SQL Injection Testing](sqlinjection.jpeg)
 
 ### 4. Patient Portal Access
 This screenshot shows the patient portal interface and documents the application's accessible functionality during the security assessment.
 
-![Patient Portal](week4/Patient_Portal.jpeg)
+![Patient Portal](Patient_Portal.jpeg)
 
 ### 5. Password Security Testing
 This screenshot documents the password security assessment, focusing on evaluating the strength of PDF passwords and their resistance to wordlist-based guessing.
 
-![Password Security Testing](week4/passwords.jpeg)
+![Password Security Testing](passwords.jpeg)
 
 ### 6. ExifTool Metadata Analysis
 This screenshot demonstrates the use of ExifTool to inspect metadata embedded in PDF files and identify potentially exposed sensitive information.
 
-![ExifTool Evidence](week4/exiftool.jpeg)
+![ExifTool Evidence](exiftool.jpeg)
